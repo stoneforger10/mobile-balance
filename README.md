@@ -7,3 +7,5 @@ The leader and validators independently fetch and hash the entire brief. Each us
 Dynamic programming tracks each reachable moment and the cheapest ways to reach it. The receipt reports the least number of counterweights, the count of minimum placements, and the lexicographically first minimum allocation in sorted pocket order. If exact balance is impossible, the result gives the smallest attainable absolute residual moment. Results use the stated idealized model.
 
 Run `pip install -r requirements-dev.txt`, `genvm-lint check contracts/MobileBalance.py`, and `python -m pytest tests -q`.
+
+[StudioNet contract](https://explorer-studio.genlayer.com/address/0x486790FbdBc33C300a28CC13A4Dbc05cEE9762D6) · [Live verification](LIVE_PROOFS.md) · [Submission](SUBMISSION.md)

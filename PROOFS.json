@@ -1,0 +1,104 @@
+{
+  "network": "StudioNet",
+  "source_commit": "b56ae87d5a8e9a22fccb44d3ec7e4da7f24921c1",
+  "transactions": [
+    {
+      "step": "deploy",
+      "signer": "0x32b05B809AeFC3e44d6415b03Ab7381E3e145531",
+      "nonce": "0x0",
+      "functionName": "deploy",
+      "args": [],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0xcaeb53c6211edbb58a067660e6573a2762b01faebf8c45a9fae184769eeea641",
+      "receipt": {
+        "hash": "0xcaeb53c6211edbb58a067660e6573a2762b01faebf8c45a9fae184769eeea641",
+        "address": "0x486790FbdBc33C300a28CC13A4Dbc05cEE9762D6",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "balance",
+      "signer": "0x32b05B809AeFC3e44d6415b03Ab7381E3e145531",
+      "nonce": "0x1",
+      "functionName": "balance",
+      "args": [
+        "stoneforger10/mobile-balance/b56ae87d5a8e9a22fccb44d3ec7e4da7f24921c1/fixtures/brief.txt",
+        "9e1eecfa2a3ff8ba60690f585f00f3ebbac37592e2520cd8a84d2a74d662c1a4"
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0xbb3efb654927f48bd0f8c70112380b4e7ebefd90921c7e2bc840b8ad7cdc859d",
+      "receipt": {
+        "hash": "0xbb3efb654927f48bd0f8c70112380b4e7ebefd90921c7e2bc840b8ad7cdc859d",
+        "address": "0x486790FbdBc33C300a28CC13A4Dbc05cEE9762D6",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    }
+  ],
+  "test_faucets": [
+    {
+      "address": "0x32b05B809AeFC3e44d6415b03Ab7381E3e145531",
+      "verified_balance_wei": "10000000000000000"
+    }
+  ],
+  "address": "0x486790FbdBc33C300a28CC13A4Dbc05cEE9762D6",
+  "source": {
+    "address": "0x486790FbdBc33C300a28CC13A4Dbc05cEE9762D6",
+    "source_match": true,
+    "sha256": "deea7211e1cbad37584a102eaf8f2b594ab97e251a304ca9078b070eab62afa5"
+  },
+  "balance": {
+    "counterweights": 2,
+    "initial_moment": -10,
+    "model": {
+      "loads": [
+        [
+          -3,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "pockets": [
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          7,
+          1
+        ]
+      ]
+    },
+    "optimal_placements": 2,
+    "placement": [
+      0,
+      2,
+      0
+    ],
+    "sha256": "9e1eecfa2a3ff8ba60690f585f00f3ebbac37592e2520cd8a84d2a74d662c1a4",
+    "source": "This tabletop model has one fixed pivot and a massless horizontal beam. A load of mass four is attached three distance units left of the pivot. A load of mass two is attached one distance unit right of the pivot. Three empty pockets are available to the right. The pocket at distance three holds up to two counterweights. The pocket at distance five also holds up to two counterweights. The pocket at distance seven holds up to one counterweight. Each counterweight has mass one.\n",
+    "status": "BALANCED",
+    "url": "https://raw.githubusercontent.com/stoneforger10/mobile-balance/b56ae87d5a8e9a22fccb44d3ec7e4da7f24921c1/fixtures/brief.txt"
+  },
+  "verified": true
+}
